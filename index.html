@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRMS – Disaster Relief Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar">
+    <div class="logo">
+      <div class="logo-icon">
+        <i class="ti ti-shield-check" aria-hidden="true"></i>
+      </div>
+      <span class="logo-text">DR<span>MS</span></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#alerts">Alerts</a></li>
+      <li><a href="#shelters">Shelters</a></li>
+      <li><a href="#volunteers">Volunteers</a></li>
+  
+    </ul>
+
+    <div class="nav-right">
+      <span class="nav-badge">
+        <i class="ti ti-bell" aria-hidden="true"></i>
+        3 active alerts
+      </span>
+      <button class="btn btn-ghost">Log in</button>
+      <button class="btn btn-orange">Get started</button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="dashboard">
+    <div class="hero-left">
+      <div class="eyebrow">
+        <i class="ti ti-satellite" aria-hidden="true"></i>
+        Emergency response platform
+      </div>
+
+      <h1 class="hero-title">
+        <span class="text-orange">Relief,</span> faster.<br />
+        <span class="text-blue">Smarter.</span><br />
+        Connected.
+      </h1>
+
+      <p class="hero-sub">
+        The Disaster Relief Management System unifies victims, volunteers, NGOs,
+        and government authorities on a single real-time platform — turning crisis
+        into coordinated action.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn btn-primary">
+          <i class="ti ti-alert-triangle" aria-hidden="true"></i>
+          Send SOS alert
+        </button>
+        <button class="btn btn-secondary">
+          <i class="ti ti-player-play" aria-hidden="true"></i>
+          Watch demo
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">60%</div>
+          <div class="stat-label">Faster response time</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">12K+</div>
+          <div class="stat-label">Volunteers deployed</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">99.9%</div>
+          <div class="stat-label">Platform uptime</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Preview -->
+    <div class="dashboard-frame">
+      <div class="dash-topbar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="dash-url">app.drms.org.pk / dashboard</span>
+      </div>
+
+      <div class="dash-body">
+        <!-- Metric Cards -->
+        <div class="metric-row">
+          <div class="metric-card metric-red">
+            <i class="ti ti-alert-circle" aria-hidden="true"></i>
+            <div class="metric-val">24</div>
+            <div class="metric-label">Active alerts</div>
+          </div>
+          <div class="metric-card metric-orange">
+            <i class="ti ti-home" aria-hidden="true"></i>
+            <div class="metric-val">148</div>
+            <div class="metric-label">Shelters open</div>
+          </div>
+          <div class="metric-card metric-green">
+            <i class="ti ti-users" aria-hidden="true"></i>
+            <div class="metric-val">3.2K</div>
+            <div class="metric-label">Volunteers live</div>
+          </div>
+          <div class="metric-card metric-blue">
+            <i class="ti ti-heart" aria-hidden="true"></i>
+            <div class="metric-val">₨18M</div>
+            <div class="metric-label">Aid raised</div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="dash-map" id="alerts">
+          <div class="map-grid"></div>
+          <span class="map-label">
+            <i class="ti ti-map-pin" aria-hidden="true"></i>
+            Live operations map
+          </span>
+          <span class="ping-dot ping-red"  style="top:38%;left:22%"></span>
+          <span class="ping-dot ping-orange" style="top:55%;left:58%"></span>
+          <span class="ping-dot ping-green" style="top:25%;left:72%"></span>
+          <span class="ping-dot ping-red"  style="top:70%;left:40%"></span>
+          <span class="ping-dot ping-orange" style="top:45%;left:85%"></span>
+        </div>
+
+        <!-- Bottom Row -->
+        <div class="dash-bottom">
+          <div class="dash-card">
+            <div class="dash-card-title">
+              <i class="ti ti-list" aria-hidden="true"></i>
+              Recent alerts
+            </div>
+            <div class="alert-item">
+              <span class="alert-dot" style="background:#FF6B6B"></span>
+              <span class="alert-text">Flood — Sector G-11</span>
+              <span class="alert-time">2m</span>
+            </div>
+            <div class="alert-item">
+              <span class="alert-dot" style="background:#FF9A3C"></span>
+              <span class="alert-text">Medical — I-8/3</span>
+              <span class="alert-time">7m</span>
+            </div>
+            <div class="alert-item">
+              <span class="alert-dot" style="background:#4ADE80"></span>
+              <span class="alert-text">Rescue — F-7 resolved</span>
+              <span class="alert-time">12m</span>
+            </div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-title">
+              <i class="ti ti-package" aria-hidden="true"></i>
+              Resource usage
+            </div>
+            <div class="progress-row">
+              <div class="progress-label">
+                <span>Food packs</span><span style="color:#4ADE80">78%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:78%;background:#4ADE80"></div>
+              </div>
+            </div>
+            <div class="progress-row">
+              <div class="progress-label">
+                <span>Medicine</span><span style="color:#FF9A3C">52%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:52%;background:#FF9A3C"></div>
+              </div>
+            </div>
+            <div class="progress-row">
+              <div class="progress-label">
+                <span>Shelter kits</span><span style="color:#FF6B6B">31%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:31%;background:#FF6B6B"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FEATURES ═══════════════ -->
+  <section class="features-section" id="shelters">
+    <div class="section-eyebrow">Platform capabilities</div>
+    <h2 class="section-title">Everything relief operations need</h2>
+    <p class="section-sub">Eight purpose-built modules — one unified system.</p>
+
+    <div class="features-grid">
+      <div class="feat-card">
+        <div class="feat-icon icon-orange">
+          <i class="ti ti-alert-triangle" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">SOS alerts</div>
+        <div class="feat-desc">One-tap emergency broadcast with auto GPS to nearest response teams.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-blue">
+          <i class="ti ti-map-pin" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">GPS tracking</div>
+        <div class="feat-desc">Live map showing positions of victims, rescue teams, and all shelters.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-teal">
+          <i class="ti ti-building" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">Shelter locator</div>
+        <div class="feat-desc">Nearest shelters with capacity status, facilities, and navigation.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-green">
+          <i class="ti ti-users" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">Volunteer management</div>
+        <div class="feat-desc">Skill-matched deployment with GPS tracking and push notifications.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-orange">
+          <i class="ti ti-heart" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">Donations</div>
+        <div class="feat-desc">Transparent financial and supply contribution tracking per operation.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-blue">
+          <i class="ti ti-bell" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">Notifications</div>
+        <div class="feat-desc">Instant push alerts, SMS, and email for every critical event.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-teal">
+          <i class="ti ti-layout-dashboard" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">Admin dashboard</div>
+        <div class="feat-desc">Bird's-eye live view of all operations, resources, and deployments.</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon icon-green">
+          <i class="ti ti-chart-bar" aria-hidden="true"></i>
+        </div>
+        <div class="feat-title">AI analytics</div>
+        <div class="feat-desc">Post-disaster reports and AI-based risk prediction for preparedness.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SOS SECTION ═══════════════ -->
+  <section class="sos-section" id="volunteers">
+    <!-- Mobile App Mockup -->
+    <div class="phone-mockup">
+      <div class="phone-header">
+        <span class="phone-title">
+          <i class="ti ti-shield-check" aria-hidden="true"></i>
+          DRMS app
+        </span>
+        <span class="phone-status">● Online</span>
+      </div>
+      <button class="sos-btn">
+        <i class="ti ti-alert-triangle" aria-hidden="true"></i>
+        SEND SOS
+      </button>
+      <div class="phone-fields">
+        <div class="phone-field">
+          <i class="ti ti-map-pin" aria-hidden="true"></i>
+          <span>Location</span>
+          <span class="field-val">33.7°N 73.1°E</span>
+        </div>
+        <div class="phone-field phone-field--tags">
+          <i class="ti ti-alert-circle" aria-hidden="true"></i>
+          <span>Emergency type</span>
+          <div class="tags">
+            <span class="tag tag-orange">Flood</span>
+            <span class="tag tag-blue">Earthquake</span>
+            <span class="tag tag-teal">Medical</span>
+            <span class="tag tag-green">Fire</span>
+          </div>
+        </div>
+        <div class="phone-field">
+          <i class="ti ti-users" aria-hidden="true"></i>
+          <span>People affected</span>
+          <span class="field-val">6</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOS Text -->
+    <div class="sos-text">
+      <h2>Help in <em>seconds,</em><br />not hours.</h2>
+      <p>
+        When disaster strikes, every second counts. One tap broadcasts your exact
+        GPS location, emergency type, and needs to the nearest available response
+        team — no calls, no delays.
+      </p>
+      <div class="sos-steps">
+        <div class="sos-step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <strong>Tap SOS</strong>
+            <span>GPS coordinates captured automatically in real time</span>
+          </div>
+        </div>
+        <div class="sos-step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <strong>Select emergency type</strong>
+            <span>Flood, earthquake, fire, medical — or describe your situation</span>
+          </div>
+        </div>
+        <div class="sos-step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <strong>Help dispatched</strong>
+            <span>Nearest team receives your alert with ETA within seconds</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="site-footer" id="analytics">
+    <div class="footer-left">
+      © 2024 <strong>DRMS</strong> — Disaster Relief Management System &nbsp;·&nbsp;
+      International Islamic University Islamabad
+    </div>
+    <nav class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Support</a>
+      <a href="#">drms.org.pk</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
